@@ -1,0 +1,68 @@
+[
+  {
+    "id": "mqtt_broker",
+    "type": "mqtt-broker",
+    "name": "Mosquitto Local",
+    "broker": "localhost",
+    "port": "1883",
+    "clientid": "node-red-aspirador",
+    "usetls": false,
+    "compatmode": true,
+    "keepalive": 60,
+    "cleansession": true,
+    "birthTopic": "",
+    "birthQos": "0",
+    "birthPayload": "",
+    "closeTopic": "",
+    "closeQos": "0",
+    "closePayload": "",
+    "willTopic": "",
+    "willQos": "0",
+    "willPayload": ""
+  },
+  {
+    "id": "mqtt_in_node",
+    "type": "mqtt in",
+    "z": "flow_main",
+    "name": "Aspirador Logs",
+    "topic": "robot/aspirador/log",
+    "qos": "0",
+    "datatype": "auto",
+    "broker": "mqtt_broker",
+    "nl": false,
+    "rap": true,
+    "rh": 0,
+    "inputs": 0,
+    "outputs": 1,
+    "x": 100,
+    "y": 100,
+    "wires": [
+      ["debug_node"]
+    ]
+  },
+  {
+    "id": "debug_node",
+    "type": "debug",
+    "z": "flow_main",
+    "name": "Debug",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "payload",
+    "targetType": "msg",
+    "statusVal": "",
+    "statusType": "auto",
+    "x": 300,
+    "y": 100,
+    "wires": []
+  },
+  {
+    "id": "flow_main",
+    "type": "tab",
+    "label": "Aspirador",
+    "disabled": false,
+    "info": "",
+    "env": []
+  }
+]

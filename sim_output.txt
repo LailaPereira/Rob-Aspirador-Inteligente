@@ -1,0 +1,650 @@
+pybullet build time: Nov 18 2025 18:32:59
+[INFO] Arena area: 7853.98, target obstacle area: 420.96, min obstacle area: 0.39
+[INFO] Obstacles spawned: 134 obstacles, 421.28 area (5.4% of arena)
+[INFO] Inicializando MQTT: broker=localhost:1883
+[INFO] Conectando ao MQTT broker em localhost:1883...
+[INFO] MQTT loop iniciado (assíncrono)
+[INFO] Sujeira spawned: s0 at (36.67, -2.82)
+[INFO] MQTT conectado com sucesso
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s0 (dist 36.77)
+[INFO] Target s0: dist=36.62, cleaning_radius=30.00
+[INFO] Contato prolongado detectado (240); entrando em EVITAR_OBSTACULO
+[INFO] Sujeira spawned: s1 at (-20.36, -20.03)
+[INFO] Target s0: dist=37.04, cleaning_radius=30.00
+[INFO] Target s0: dist=36.93, cleaning_radius=30.00
+[INFO] Sujeira spawned: s2 at (18.51, 33.16)
+[INFO] Contato prolongado detectado (246); entrando em EVITAR_OBSTACULO
+[INFO] Sujeira spawned: s3 at (-13.70, -20.01)
+[INFO] Target s0: dist=37.15, cleaning_radius=30.00
+[INFO] Target s0: dist=35.95, cleaning_radius=30.00
+[INFO] Sujeira spawned: s4 at (-6.45, -46.06)
+[INFO] Target s0: dist=34.49, cleaning_radius=30.00
+[INFO] Target s0: dist=33.04, cleaning_radius=30.00
+[INFO] Sujeira spawned: s5 at (-4.79, 21.98)
+[INFO] Target s0: dist=31.58, cleaning_radius=30.00
+[INFO] Target s0: dist=30.12, cleaning_radius=30.00
+[INFO] Alcançou sujeira s0 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s0 em t=11.09
+[INFO] Sujeira s0 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s5 (dist 23.45)
+[INFO] Alcançou sujeira s5 a dist 23.45; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s5 em t=11.10
+[INFO] Sujeira s5 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s3 (dist 30.03)
+[INFO] Alcançou sujeira s3 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s3 em t=11.79
+[INFO] Sujeira s3 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s2 (dist 33.89)
+[INFO] Sujeira spawned: s6 at (31.84, -13.28)
+[INFO] Target s2: dist=34.14, cleaning_radius=30.00
+[INFO] Target s2: dist=33.89, cleaning_radius=30.00
+[INFO] Sujeira spawned: s7 at (6.03, 33.17)
+[INFO] Target s2: dist=32.44, cleaning_radius=30.00
+[INFO] Target s2: dist=30.98, cleaning_radius=30.00
+[INFO] Alcançou sujeira s2 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s2 em t=15.68
+[INFO] Sujeira s2 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s6 (dist 27.97)
+[INFO] Alcançou sujeira s6 a dist 27.97; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s6 em t=15.70
+[INFO] Sujeira s6 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s7 (dist 29.10)
+[INFO] Alcançou sujeira s7 a dist 29.10; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s7 em t=15.71
+[INFO] Sujeira s7 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s1 (dist 39.06)
+[INFO] Sujeira spawned: s8 at (-28.48, -31.65)
+[INFO] Target s1: dist=39.32, cleaning_radius=30.00
+[INFO] Target s1: dist=38.67, cleaning_radius=30.00
+[INFO] Sujeira spawned: s9 at (44.62, -6.47)
+[INFO] Target s1: dist=37.21, cleaning_radius=30.00
+[INFO] Target s1: dist=35.74, cleaning_radius=30.00
+[INFO] Sujeira spawned: s10 at (1.77, 30.29)
+[INFO] Target s1: dist=34.28, cleaning_radius=30.00
+[INFO] Target s1: dist=32.82, cleaning_radius=30.00
+[INFO] Sujeira spawned: s11 at (-24.09, 34.38)
+[INFO] Target s1: dist=31.36, cleaning_radius=30.00
+[INFO] Alcançou sujeira s1 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s1 em t=22.94
+[INFO] Sujeira s1 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s10 (dist 30.76)
+[INFO] Target s10: dist=30.81, cleaning_radius=30.00
+[INFO] Sujeira spawned: s12 at (21.02, 29.20)
+[INFO] Target s10: dist=30.57, cleaning_radius=30.00
+[INFO] Contato prolongado detectado (240); entrando em EVITAR_OBSTACULO
+[INFO] Sujeira spawned: s13 at (-21.06, 20.19)
+[INFO] Target s10: dist=30.47, cleaning_radius=30.00
+[INFO] Alcançou sujeira s10 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s10 em t=27.35
+[INFO] Sujeira s10 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s13 (dist 28.74)
+[INFO] Alcançou sujeira s13 a dist 28.74; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s13 em t=27.36
+[INFO] Sujeira s13 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s12 (dist 35.82)
+[INFO] Sujeira spawned: s14 at (-16.78, 32.09)
+[INFO] Target s12: dist=35.11, cleaning_radius=30.00
+[INFO] Contato prolongado detectado (240); entrando em EVITAR_OBSTACULO
+[INFO] Sujeira spawned: s15 at (28.40, -29.24)
+[INFO] Target s12: dist=34.12, cleaning_radius=30.00
+[INFO] Sujeira spawned: s16 at (-32.64, -27.18)
+[INFO] Target s12: dist=32.66, cleaning_radius=30.00
+[INFO] Target s12: dist=31.20, cleaning_radius=30.00
+[INFO] Alcançou sujeira s12 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s12 em t=33.83
+[INFO] Sujeira s12 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s14 (dist 32.56)
+[INFO] Target s14: dist=32.46, cleaning_radius=30.00
+[INFO] Sujeira spawned: s17 at (-1.67, 23.18)
+[INFO] Target s14: dist=31.12, cleaning_radius=30.00
+[INFO] Alcançou sujeira s14 a dist 29.99; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s14 em t=35.78
+[INFO] Sujeira s14 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s17 (dist 15.32)
+[INFO] Alcançou sujeira s17 a dist 15.32; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s17 em t=35.79
+[INFO] Sujeira s17 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s11 (dist 36.50)
+[INFO] Target s11: dist=36.20, cleaning_radius=30.00
+[INFO] Sujeira spawned: s18 at (-3.37, 18.58)
+[INFO] Target s11: dist=34.74, cleaning_radius=30.00
+[INFO] Target s11: dist=33.28, cleaning_radius=30.00
+[INFO] Sujeira spawned: s19 at (-8.22, -19.79)
+[INFO] Target s11: dist=31.82, cleaning_radius=30.00
+[INFO] Target s11: dist=30.36, cleaning_radius=30.00
+[INFO] Sujeira spawned: s20 at (24.62, 18.38)
+[INFO] Alcançou sujeira s11 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s11 em t=40.25
+[INFO] Sujeira s11 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s18 (dist 5.74)
+[INFO] Alcançou sujeira s18 a dist 5.74; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s18 em t=40.26
+[INFO] Sujeira s18 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s20 (dist 28.40)
+[INFO] Alcançou sujeira s20 a dist 28.40; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s20 em t=40.28
+[INFO] Sujeira s20 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s19 (dist 33.00)
+[INFO] Target s19: dist=32.97, cleaning_radius=30.00
+[INFO] Target s19: dist=31.59, cleaning_radius=30.00
+[INFO] Sujeira spawned: s21 at (-24.65, 28.04)
+[INFO] Target s19: dist=30.13, cleaning_radius=30.00
+[INFO] Alcançou sujeira s19 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s19 em t=43.09
+[INFO] Sujeira s19 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s21 (dist 26.80)
+[INFO] Alcançou sujeira s21 a dist 26.80; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s21 em t=43.10
+[INFO] Sujeira s21 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s16 (dist 46.45)
+[INFO] Target s16: dist=45.17, cleaning_radius=30.00
+[INFO] Sujeira spawned: s22 at (-1.20, -13.69)
+[INFO] Target s16: dist=43.71, cleaning_radius=30.00
+[INFO] Target s16: dist=42.25, cleaning_radius=30.00
+[INFO] Sujeira spawned: s23 at (12.02, 36.27)
+[INFO] Target s16: dist=40.79, cleaning_radius=30.00
+[INFO] Target s16: dist=39.33, cleaning_radius=30.00
+[INFO] Sujeira spawned: s24 at (4.90, 5.89)
+[INFO] Target s16: dist=37.87, cleaning_radius=30.00
+[INFO] Target s16: dist=36.41, cleaning_radius=30.00
+[INFO] Sujeira spawned: s25 at (6.64, -13.72)
+[INFO] Target s16: dist=34.95, cleaning_radius=30.00
+[INFO] Target s16: dist=33.49, cleaning_radius=30.00
+[INFO] Sujeira spawned: s26 at (22.37, -1.42)
+[INFO] Target s16: dist=32.03, cleaning_radius=30.00
+[INFO] Target s16: dist=30.57, cleaning_radius=30.00
+[INFO] Sujeira spawned: s27 at (20.01, 37.81)
+[INFO] Alcançou sujeira s16 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s16 em t=54.40
+[INFO] Sujeira s16 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s22 (dist 16.99)
+[INFO] Alcançou sujeira s22 a dist 16.99; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s22 em t=54.41
+[INFO] Sujeira s22 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s24 (dist 21.53)
+[INFO] Alcançou sujeira s24 a dist 21.53; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s24 em t=54.42
+[INFO] Sujeira s24 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s25 (dist 23.69)
+[INFO] Alcançou sujeira s25 a dist 23.69; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s25 em t=54.43
+[INFO] Sujeira s25 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s8 (dist 31.64)
+[INFO] Target s8: dist=30.82, cleaning_radius=30.00
+[INFO] Alcançou sujeira s8 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s8 em t=55.57
+[INFO] Sujeira s8 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s26 (dist 37.87)
+[INFO] Target s26: dist=37.95, cleaning_radius=30.00
+[INFO] Sujeira spawned: s28 at (-19.87, -18.44)
+[INFO] Target s26: dist=36.75, cleaning_radius=30.00
+[INFO] Target s26: dist=36.50, cleaning_radius=30.00
+[INFO] Sujeira spawned: s29 at (-20.54, 2.15)
+[INFO] Contato prolongado detectado (240); entrando em EVITAR_OBSTACULO
+[INFO] Target s26: dist=36.54, cleaning_radius=30.00
+[INFO] Sujeira spawned: s30 at (43.87, 1.44)
+[INFO] Target s26: dist=35.94, cleaning_radius=30.00
+[INFO] Contato prolongado detectado (297); entrando em EVITAR_OBSTACULO
+[INFO] Sujeira spawned: s31 at (-44.27, 15.72)
+[INFO] Target s26: dist=35.45, cleaning_radius=30.00
+[INFO] Target s26: dist=34.01, cleaning_radius=30.00
+[INFO] Sujeira spawned: s32 at (-40.50, -11.21)
+[INFO] Target s26: dist=32.55, cleaning_radius=30.00
+[INFO] Target s26: dist=31.09, cleaning_radius=30.00
+[INFO] Sujeira spawned: s33 at (-41.53, -18.94)
+[INFO] Alcançou sujeira s26 a dist 29.99; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s26 em t=66.76
+[INFO] Sujeira s26 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s29 (dist 14.07)
+[INFO] Alcançou sujeira s29 a dist 14.07; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s29 em t=66.77
+[INFO] Sujeira s29 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s28 (dist 19.53)
+[INFO] Alcançou sujeira s28 a dist 19.53; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s28 em t=66.78
+[INFO] Sujeira s28 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s32 (dist 33.89)
+[INFO] Target s32: dist=34.17, cleaning_radius=30.00
+[INFO] Target s32: dist=34.21, cleaning_radius=30.00
+[INFO] Sujeira spawned: s34 at (-25.98, 34.72)
+[INFO] Target s32: dist=32.78, cleaning_radius=30.00
+[INFO] Target s32: dist=31.32, cleaning_radius=30.00
+[INFO] Sujeira spawned: s35 at (-27.52, 31.36)
+[INFO] Alcançou sujeira s32 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s32 em t=70.91
+[INFO] Sujeira s32 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s33 (dist 33.30)
+[INFO] Target s33: dist=33.19, cleaning_radius=30.00
+[INFO] Target s33: dist=31.75, cleaning_radius=30.00
+[INFO] Sujeira spawned: s36 at (37.69, -25.79)
+[INFO] Target s33: dist=30.29, cleaning_radius=30.00
+[INFO] Alcançou sujeira s33 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s33 em t=73.20
+[INFO] Sujeira s33 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s31 (dist 37.63)
+[INFO] Target s31: dist=36.63, cleaning_radius=30.00
+[INFO] Sujeira spawned: s37 at (-4.07, -39.72)
+[INFO] Target s31: dist=35.17, cleaning_radius=30.00
+[INFO] Target s31: dist=33.71, cleaning_radius=30.00
+[INFO] Sujeira spawned: s38 at (-23.75, 0.09)
+[INFO] Target s31: dist=32.25, cleaning_radius=30.00
+[INFO] Target s31: dist=31.10, cleaning_radius=30.00
+[INFO] Sujeira spawned: s39 at (-42.15, -10.05)
+[INFO] Contato prolongado detectado (240); entrando em EVITAR_OBSTACULO
+[INFO] Target s31: dist=31.12, cleaning_radius=30.00
+[INFO] Sujeira spawned: s40 at (-10.33, -38.93)
+[INFO] Target s31: dist=31.23, cleaning_radius=30.00
+[INFO] Contato prolongado detectado (446); entrando em EVITAR_OBSTACULO
+[INFO] Sujeira spawned: s41 at (-11.49, -3.30)
+[INFO] Target s31: dist=30.53, cleaning_radius=30.00
+[INFO] Sujeira spawned: s42 at (-12.01, -25.63)
+[INFO] Alcançou sujeira s31 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s31 em t=84.37
+[INFO] Sujeira s31 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s38 (dist 4.65)
+[INFO] Alcançou sujeira s38 a dist 4.65; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s38 em t=84.38
+[INFO] Sujeira s38 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s41 (dist 10.31)
+[INFO] Alcançou sujeira s41 a dist 10.31; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s41 em t=84.40
+[INFO] Sujeira s41 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s39 (dist 21.23)
+[INFO] Alcançou sujeira s39 a dist 21.23; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s39 em t=84.41
+[INFO] Sujeira s39 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s42 (dist 23.63)
+[INFO] Alcançou sujeira s42 a dist 23.63; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s42 em t=84.42
+[INFO] Sujeira s42 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s35 (dist 35.93)
+[INFO] Target s35: dist=35.15, cleaning_radius=30.00
+[INFO] Target s35: dist=33.69, cleaning_radius=30.00
+[INFO] Sujeira spawned: s43 at (-14.70, -24.07)
+[INFO] Target s35: dist=32.23, cleaning_radius=30.00
+[INFO] Target s35: dist=30.77, cleaning_radius=30.00
+[INFO] Sujeira spawned: s44 at (-0.42, 29.98)
+[INFO] Alcançou sujeira s35 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s35 em t=88.53
+[INFO] Sujeira s35 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s43 (dist 27.06)
+[INFO] Alcançou sujeira s43 a dist 27.06; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s43 em t=88.55
+[INFO] Sujeira s43 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s34 (dist 33.14)
+[INFO] Target s34: dist=32.49, cleaning_radius=30.00
+[INFO] Target s34: dist=31.03, cleaning_radius=30.00
+[INFO] Sujeira spawned: s45 at (34.47, 19.58)
+[INFO] Alcançou sujeira s34 a dist 29.99; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s34 em t=90.72
+[INFO] Sujeira s34 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s44 (dist 33.91)
+[INFO] Target s44: dist=33.57, cleaning_radius=30.00
+[INFO] Sujeira spawned: s46 at (-28.20, -12.60)
+[INFO] Target s44: dist=32.11, cleaning_radius=30.00
+[INFO] Target s44: dist=30.65, cleaning_radius=30.00
+[INFO] Alcançou sujeira s44 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s44 em t=93.45
+[INFO] Sujeira s44 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s46 (dist 21.84)
+[INFO] Alcançou sujeira s46 a dist 21.84; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s46 em t=93.47
+[INFO] Sujeira s46 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s23 (dist 43.33)
+[INFO] Sujeira spawned: s47 at (-23.71, 32.40)
+[INFO] Target s23: dist=42.56, cleaning_radius=30.00
+[INFO] Target s23: dist=41.10, cleaning_radius=30.00
+[INFO] Sujeira spawned: s48 at (21.86, -31.01)
+[INFO] Target s23: dist=39.64, cleaning_radius=30.00
+[INFO] Target s23: dist=38.18, cleaning_radius=30.00
+[INFO] Sujeira spawned: s49 at (-44.71, -11.39)
+[INFO] Target s23: dist=36.72, cleaning_radius=30.00
+[INFO] Target s23: dist=35.26, cleaning_radius=30.00
+[INFO] Sujeira spawned: s50 at (-36.81, 13.24)
+[INFO] Target s23: dist=33.80, cleaning_radius=30.00
+[INFO] Target s23: dist=32.34, cleaning_radius=30.00
+[INFO] Sujeira spawned: s51 at (-19.06, -29.89)
+[INFO] Target s23: dist=30.88, cleaning_radius=30.00
+[INFO] Alcançou sujeira s23 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s23 em t=102.87
+[INFO] Sujeira s23 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s47 (dist 20.51)
+[INFO] Alcançou sujeira s47 a dist 20.51; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s47 em t=102.88
+[INFO] Sujeira s47 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s50 (dist 26.39)
+[INFO] Alcançou sujeira s50 a dist 26.39; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s50 em t=102.90
+[INFO] Sujeira s50 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s27 (dist 37.27)
+[INFO] Target s27: dist=37.25, cleaning_radius=30.00
+[INFO] Contato prolongado detectado (240); entrando em EVITAR_OBSTACULO
+[INFO] Sujeira spawned: s52 at (-33.08, -33.12)
+[INFO] Target s27: dist=37.50, cleaning_radius=30.00
+[INFO] Sujeira spawned: s53 at (6.99, -40.62)
+[INFO] Target s27: dist=37.22, cleaning_radius=30.00
+[INFO] Contato prolongado detectado (255); entrando em EVITAR_OBSTACULO
+[INFO] Sujeira spawned: s54 at (39.38, -9.91)
+[INFO] Target s27: dist=37.18, cleaning_radius=30.00
+[INFO] Target s27: dist=36.51, cleaning_radius=30.00
+[INFO] Sujeira spawned: s55 at (14.03, -20.68)
+[INFO] Target s27: dist=35.05, cleaning_radius=30.00
+[INFO] Target s27: dist=33.59, cleaning_radius=30.00
+[INFO] Sujeira spawned: s56 at (17.28, -12.37)
+[INFO] Target s27: dist=32.13, cleaning_radius=30.00
+[INFO] Target s27: dist=30.67, cleaning_radius=30.00
+[INFO] Alcançou sujeira s27 a dist 29.99; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s27 em t=113.47
+[INFO] Sujeira s27 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s45 (dist 40.36)
+[INFO] Sujeira spawned: s57 at (15.59, -33.89)
+[INFO] Target s45: dist=39.62, cleaning_radius=30.00
+[INFO] Target s45: dist=38.16, cleaning_radius=30.00
+[INFO] Sujeira spawned: s58 at (-7.28, 6.76)
+[INFO] Target s45: dist=36.71, cleaning_radius=30.00
+[INFO] Target s45: dist=35.25, cleaning_radius=30.00
+[INFO] Sujeira spawned: s59 at (21.32, -5.13)
+[INFO] Target s45: dist=33.79, cleaning_radius=30.00
+[INFO] Target s45: dist=32.33, cleaning_radius=30.00
+[INFO] Sujeira spawned: s60 at (4.95, -1.41)
+[INFO] Target s45: dist=30.87, cleaning_radius=30.00
+[INFO] Alcançou sujeira s45 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s45 em t=120.61
+[INFO] Sujeira s45 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s58 (dist 19.22)
+[INFO] Alcançou sujeira s58 a dist 19.22; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s58 em t=120.62
+[INFO] Sujeira s58 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s60 (dist 23.31)
+[INFO] Alcançou sujeira s60 a dist 23.31; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s60 em t=120.63
+[INFO] Sujeira s60 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s59 (dist 31.79)
+[INFO] Target s59: dist=31.36, cleaning_radius=30.00
+[INFO] Alcançou sujeira s59 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s59 em t=121.95
+[INFO] Sujeira s59 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s56 (dist 34.85)
+[INFO] Sujeira spawned: s61 at (-9.39, 33.49)
+[INFO] Target s56: dist=34.78, cleaning_radius=30.00
+[INFO] Target s56: dist=33.32, cleaning_radius=30.00
+[INFO] Sujeira spawned: s62 at (6.84, 11.45)
+[INFO] Target s56: dist=31.86, cleaning_radius=30.00
+[INFO] Target s56: dist=30.40, cleaning_radius=30.00
+[INFO] Alcançou sujeira s56 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s56 em t=125.28
+[INFO] Sujeira s56 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s62 (dist 4.55)
+[INFO] Alcançou sujeira s62 a dist 4.55; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s62 em t=125.30
+[INFO] Sujeira s62 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s61 (dist 24.29)
+[INFO] Alcançou sujeira s61 a dist 24.29; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s61 em t=125.31
+[INFO] Sujeira s61 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s55 (dist 37.23)
+[INFO] Sujeira spawned: s63 at (-26.05, 1.82)
+[INFO] Target s55: dist=36.22, cleaning_radius=30.00
+[INFO] Target s55: dist=34.76, cleaning_radius=30.00
+[INFO] Sujeira spawned: s64 at (-28.98, -31.82)
+[INFO] Target s55: dist=33.31, cleaning_radius=30.00
+[INFO] Target s55: dist=31.85, cleaning_radius=30.00
+[INFO] Sujeira spawned: s65 at (25.32, 8.32)
+[INFO] Target s55: dist=30.39, cleaning_radius=30.00
+[INFO] Alcançou sujeira s55 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s55 em t=130.27
+[INFO] Sujeira s55 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s65 (dist 16.59)
+[INFO] Alcançou sujeira s65 a dist 16.59; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s65 em t=130.29
+[INFO] Sujeira s65 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s63 (dist 35.49)
+[INFO] Target s63: dist=34.88, cleaning_radius=30.00
+[INFO] Sujeira spawned: s66 at (24.99, -3.67)
+[INFO] Target s63: dist=33.42, cleaning_radius=30.00
+[INFO] Target s63: dist=31.96, cleaning_radius=30.00
+[INFO] Sujeira spawned: s67 at (-5.53, 19.08)
+[INFO] Target s63: dist=30.50, cleaning_radius=30.00
+[INFO] Alcançou sujeira s63 a dist 29.99; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s63 em t=134.36
+[INFO] Sujeira s63 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s67 (dist 14.97)
+[INFO] Alcançou sujeira s67 a dist 14.97; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s67 em t=134.37
+[INFO] Sujeira s67 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s66 (dist 24.08)
+[INFO] Alcançou sujeira s66 a dist 24.08; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s66 em t=134.38
+[INFO] Sujeira s66 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s54 (dist 39.74)
+[INFO] Target s54: dist=40.04, cleaning_radius=30.00
+[INFO] Sujeira spawned: s68 at (35.50, -6.94)
+[INFO] Target s54: dist=38.86, cleaning_radius=30.00
+[INFO] Target s54: dist=37.40, cleaning_radius=30.00
+[INFO] Sujeira spawned: s69 at (18.68, 8.66)
+[INFO] Target s54: dist=35.94, cleaning_radius=30.00
+[INFO] Target s54: dist=34.48, cleaning_radius=30.00
+[INFO] Sujeira spawned: s70 at (-6.78, 40.25)
+[INFO] Target s54: dist=33.02, cleaning_radius=30.00
+[INFO] Target s54: dist=31.56, cleaning_radius=30.00
+[INFO] Sujeira spawned: s71 at (-7.80, -7.59)
+[INFO] Target s54: dist=31.32, cleaning_radius=30.00
+[INFO] Contato prolongado detectado (240); entrando em EVITAR_OBSTACULO
+[INFO] Sujeira spawned: s72 at (32.80, -24.24)
+[INFO] Target s54: dist=31.42, cleaning_radius=30.00
+[INFO] Target s54: dist=30.28, cleaning_radius=30.00
+[INFO] Alcançou sujeira s54 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s54 em t=145.52
+[INFO] Sujeira s54 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s69 (dist 8.23)
+[INFO] Alcançou sujeira s69 a dist 8.23; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s69 em t=145.54
+[INFO] Sujeira s69 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s71 (dist 22.98)
+[INFO] Alcançou sujeira s71 a dist 22.98; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s71 em t=145.55
+[INFO] Sujeira s71 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s68 (dist 25.23)
+[INFO] Alcançou sujeira s68 a dist 25.23; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s68 em t=145.56
+[INFO] Sujeira s68 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s30 (dist 31.48)
+[INFO] Contato prolongado detectado (240); entrando em EVITAR_OBSTACULO
+[INFO] Sujeira spawned: s73 at (36.80, 28.65)
+[INFO] Target s30: dist=31.39, cleaning_radius=30.00
+[INFO] Sujeira spawned: s74 at (19.29, 27.20)
+[INFO] Target s30: dist=31.35, cleaning_radius=30.00
+[INFO] Contato prolongado detectado (450); entrando em EVITAR_OBSTACULO
+[INFO] Sujeira spawned: s75 at (-9.98, 46.19)
+[INFO] Target s30: dist=31.94, cleaning_radius=30.00
+[INFO] Sujeira spawned: s76 at (42.91, -8.52)
+[INFO] Target s30: dist=32.06, cleaning_radius=30.00
+[INFO] Contato prolongado detectado (424); entrando em EVITAR_OBSTACULO
+[INFO] Sujeira spawned: s77 at (12.46, 13.75)
+[INFO] Target s30: dist=31.29, cleaning_radius=30.00
+[INFO] Alcançou sujeira s30 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s30 em t=154.90
+[INFO] Sujeira s30 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s77 (dist 10.45)
+[INFO] Alcançou sujeira s77 a dist 10.45; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s77 em t=154.91
+[INFO] Sujeira s77 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s74 (dist 24.39)
+[INFO] Alcançou sujeira s74 a dist 24.39; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s74 em t=154.92
+[INFO] Sujeira s74 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s76 (dist 31.32)
+[INFO] Target s76: dist=31.22, cleaning_radius=30.00
+[INFO] Alcançou sujeira s76 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s76 em t=155.85
+[INFO] Sujeira s76 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s9 (dist 30.90)
+[INFO] Sujeira spawned: s78 at (3.70, 12.30)
+[INFO] Target s9: dist=30.68, cleaning_radius=30.00
+[INFO] Target s9: dist=30.46, cleaning_radius=30.00
+[INFO] Contato prolongado detectado (240); entrando em EVITAR_OBSTACULO
+[INFO] Sujeira spawned: s79 at (-8.16, -42.18)
+[INFO] Target s9: dist=30.50, cleaning_radius=30.00
+[INFO] Alcançou sujeira s9 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s9 em t=159.43
+[INFO] Sujeira s9 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s78 (dist 15.32)
+[INFO] Alcançou sujeira s78 a dist 15.32; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s78 em t=159.44
+[INFO] Sujeira s78 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s73 (dist 32.12)
+[INFO] Sujeira spawned: s80 at (2.12, -35.73)
+[INFO] Target s73: dist=31.45, cleaning_radius=30.00
+[INFO] Alcançou sujeira s73 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s73 em t=161.00
+[INFO] Sujeira s73 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s72 (dist 32.91)
+[INFO] Sujeira spawned: s81 at (-27.04, 25.29)
+[INFO] Target s72: dist=32.30, cleaning_radius=30.00
+[INFO] Target s72: dist=30.84, cleaning_radius=30.00
+[INFO] Alcançou sujeira s72 a dist 29.99; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s72 em t=163.59
+[INFO] Sujeira s72 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s15 (dist 33.26)
+[INFO] Sujeira spawned: s82 at (33.09, -11.30)
+[INFO] Target s15: dist=32.67, cleaning_radius=30.00
+[INFO] Target s15: dist=31.21, cleaning_radius=30.00
+[INFO] Alcançou sujeira s15 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s15 em t=165.84
+[INFO] Sujeira s15 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s82 (dist 16.35)
+[INFO] Alcançou sujeira s82 a dist 16.35; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s82 em t=165.85
+[INFO] Sujeira s82 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s36 (dist 30.52)
+[INFO] Sujeira spawned: s83 at (-0.77, 32.69)
+[INFO] Target s36: dist=30.32, cleaning_radius=30.00
+[INFO] Alcançou sujeira s36 a dist 29.99; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s36 em t=166.23
+[INFO] Sujeira s36 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s48 (dist 30.39)
+[INFO] Alcançou sujeira s48 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s48 em t=166.52
+[INFO] Sujeira s48 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s57 (dist 33.39)
+[INFO] Target s57: dist=32.71, cleaning_radius=30.00
+[INFO] Sujeira spawned: s84 at (18.05, -9.84)
+[INFO] Target s57: dist=31.25, cleaning_radius=30.00
+[INFO] Alcançou sujeira s57 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s57 em t=168.87
+[INFO] Sujeira s57 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s84 (dist 6.19)
+[INFO] Alcançou sujeira s84 a dist 6.19; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s84 em t=168.88
+[INFO] Sujeira s84 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s80 (dist 36.58)
+[INFO] Target s80: dist=36.41, cleaning_radius=30.00
+[INFO] Sujeira spawned: s85 at (-0.18, -5.08)
+[INFO] Target s80: dist=34.95, cleaning_radius=30.00
+[INFO] Target s80: dist=33.71, cleaning_radius=30.00
+[INFO] Contato prolongado detectado (240); entrando em EVITAR_OBSTACULO
+[INFO] Sujeira spawned: s86 at (-5.93, -6.96)
+[INFO] Target s80: dist=33.54, cleaning_radius=30.00
+[INFO] Sujeira spawned: s87 at (-27.57, -9.40)
+[INFO] Target s80: dist=32.56, cleaning_radius=30.00
+[INFO] Target s80: dist=31.09, cleaning_radius=30.00
+[INFO] Alcançou sujeira s80 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s80 em t=175.76
+[INFO] Sujeira s80 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s85 (dist 19.46)
+[INFO] Alcançou sujeira s85 a dist 19.46; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s85 em t=175.77
+[INFO] Sujeira s85 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s86 (dist 24.68)
+[INFO] Alcançou sujeira s86 a dist 24.68; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s86 em t=175.78
+[INFO] Sujeira s86 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s53 (dist 32.15)
+[INFO] Sujeira spawned: s88 at (-30.14, -29.78)
+[INFO] Target s53: dist=31.85, cleaning_radius=30.00
+[INFO] Target s53: dist=30.39, cleaning_radius=30.00
+[INFO] Alcançou sujeira s53 a dist 30.00; iniciando limpeza
+[INFO] LIMPAR: Limpando sujeira s53 em t=177.27
+[INFO] Sujeira s53 removida (motivo=cleaned)
+[INFO] LIMPAR -> EXPLORAR
+[INFO] EXPLORAR -> IR_PARA_SUJEIRA: Alvo definido: s37 (dist 34.76)
+[INFO] Sujeira spawned: s89 at (-20.89, 37.29)
+[INFO] Target s37: dist=33.71, cleaning_radius=30.00
+[INFO] Target s37: dist=32.25, cleaning_radius=30.00
+[INFO] Sujeira spawned: s90 at (22.98, -7.86)
+[INFO] Simulation complete. Summary saved to result_summary.json
+[INFO] MQTT desconectado normalmente

@@ -1,6 +1,3 @@
-# Rob-Aspirador-Inteligente
-Projeto do Robô Aspirador Inteligente desenvolvido para a disciplina de Robótica.
-
 # Robô Aspirador Inteligente — Simulação Autônoma
 
 Este repositório apresenta a simulação de um **robô aspirador inteligente**, desenvolvida em Python, com foco em navegação autônoma, tomada de decisão e integração com ferramentas externas para monitoramento.  
@@ -54,7 +51,7 @@ cd Rob-Aspirador-Inteligente
 3.Inicie a simulação:
 python aspirador_sim.py
 
-**## Monitoramento no Node-RED**
+## Monitoramento no Node-RED
 
 O sistema pode ser acompanhado visualmente através do Node-RED:
 
@@ -70,7 +67,7 @@ node-red-dashboard-flow.json
 
 Acesse o dashboard para acompanhar os dados emitidos pela simulação em tempo real.
 
-**## Saídas da Simulação**
+## Saídas da Simulação
 
 Durante a execução, o projeto gera arquivos que registram o comportamento do robô, incluindo decisões tomadas, detecção de sujeira e mensagens transmitidas via MQTT.
 
@@ -82,7 +79,7 @@ sim_output.txt
 
 mqtt_output.txt
 
-**## Possíveis Extensões**
+## Possíveis Extensões
 
 Inclusão de obstáculos dinâmicos
 
